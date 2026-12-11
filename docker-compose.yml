@@ -1,0 +1,9 @@
+# Optional: local run with `docker compose up -d --build`
+services:
+  nurah:
+    build: .
+    image: nurah-site:local
+    container_name: nurah-site
+    ports:
+      - "8081:80"
+    restart: unless-stopped

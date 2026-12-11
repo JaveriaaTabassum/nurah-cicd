@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us - Nishat-e-Gul</title>
+<style>
+*{margin:0; padding:0; box-sizing:border-box;}
+body{font-family: Arial, sans-serif; background:#ffffff; color:#222;}
+
+ header{
+    background-color: #4b1c32;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 40px;
+  }
+  .logo{
+    font-size: 26px;
+    font-weight: bold;
+  }
+  nav a{
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 13px;
+    font-family: Arial, sans-serif;
+  }
+  nav a:hover{
+    color:#cf7276;
+    text-decoration: underline;
+  }
+.top-header{
+  background:#efa3bc;
+  text-align:center;
+  padding:70px 20px 60px;
+}
+.top-header .small{
+  font-size:11px;
+  letter-spacing:4px;
+  font-weight:700;
+  color:#4a2a3a;
+  text-transform:uppercase;
+  margin-bottom:15px;
+}
+.top-header h1{
+  font-family: Georgia, serif;
+  font-size:48px;
+  color:#4a2a3a;
+  margin-bottom:12px;
+}
+.top-header p{
+  color:#666;
+  font-size:14px;
+}
+
+/* MAIN CONTACT SECTION */
+.contact-container{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:80px;
+  padding:80px 80px;
+  max-width:1200px;
+  margin:0 auto;
+}
+
+/* LEFT SIDE */
+.visit h2{
+  font-family: Georgia, serif;
+  font-size:28px;
+  color:#222;
+  margin-bottom:30px;
+}
+.visit p{
+  font-size:14px;
+  margin-bottom:16px;
+  color:#333;
+}
+.visit b{color:#111;}
+
+/* RIGHT SIDE - FORM */
+.form-box{
+  background:#fcfcfc;
+  padding:10px;
+}
+.form-box label{
+  display:block;
+  font-size:13px;
+  font-weight:600;
+  margin-bottom:6px;
+  margin-top:18px;
+}
+.form-box input, .form-box textarea{
+  width:100%;
+  padding:12px 14px;
+  border:1px solid #eee;
+  border-radius:6px;
+  background:#ffffff;
+  font-size:14px;
+  outline:none;
+}
+.form-box input:focus, .form-box textarea:focus{
+  border-color:#c38aae;
+}
+.form-box textarea{
+  height:120px;
+  resize:none;
+}
+.form-box button{
+  margin-top:20px;
+  background:#5a2a4a;
+  color:white;
+  border:none;
+  padding:12px 30px;
+  border-radius:6px;
+  font-weight:600;
+  cursor:pointer;
+  width:100%;
+}
+.form-box button:hover{
+  background:#7a4a7b;
+}
+
+
+  .top-header h1{font-size:36px;}
+
+</style>
+</head>
+<body>
+  <header>
+    <div><h1>Nishat-e-Gul</h1></div>
+    <nav class="head">
+      <a href="index.html ">Home</a>
+       <a href=" dress.html">Dresses</a>
+        <a href=" collection.html">Collection</a>
+         <a href=" contact.html">Contact</a>
+         <a href=" about.html">About</a>
+    </nav>
+  </header>
+
+<!-- TOP -->
+<div class="top-header">
+  <div class="small">Get In Touch</div>
+  <h1>Contact Us</h1>
+  <p>We would love to hear from you.</p>
+</div>
+
+<!-- BOTTOM -->
+<div class="contact-container">
+  <!-- LEFT -->
+  <div class="visit">
+    <h2>Visit Nishat-e-Gul</h2>
+    <p><b>Email:</b> info@nishategul.com</p>
+    <p><b>Phone:</b> +92 300 1234567</p>
+    <p><b>Location:</b> Pakistan</p>
+    <p><b>Hours:</b> Monday - Saturday, 10.00 AM - 7.00 PM</p>
+  </div>
+
+  <!-- RIGHT -->
+  <div class="form-box">
+    <form>
+      <label>Name</label>
+      <input type="text" placeholder="Your name">
+
+      <label>Email</label>
+      <input type="email" placeholder="Your email">
+
+      <label>Message</label>
+      <textarea placeholder="Write your message"></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</div>
+
+</body>
+</html>

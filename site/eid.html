@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styling.css">
+</head>
+
+<style>
+   * {
+    margin:0;
+    padding:0;
+      box-sizing:border-box;
+    font-family : 'Georgia', serif;
+    }
+    body{
+    background-color:  white;  
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+.small-title {
+
+    letter-spacing: 3px;
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+    color: #d08ba8;
+}
+
+  /* Header - same as your other pages */
+  header{
+    background-color: #4b1c32;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 40px;
+  }
+  .logo{
+    font-size: 18px;
+    
+  }
+  nav a{
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 13px;
+    font-family: Arial, sans-serif;
+  }
+  nav a:hover{
+    color:#cf7276;
+    text-decoration: underline;
+  }
+  .top-header{
+  background:#efa3bc;
+  text-align:center;
+  padding:70px 20px 60px;
+}
+.top-header .small{
+  font-size:11px;
+  letter-spacing:4px;
+  font-weight:700;
+  color:#4a2a3a;
+  text-transform:uppercase;
+  margin-bottom:15px;
+}
+.top-header h1{
+  font-family: Georgia, serif;
+  font-size:30px;
+  color:#4a2a3a;
+  margin-bottom:10px;
+}
+.top-header p{
+  color:#666;
+  font-size:14px;
+}
+.dress_list{
+  display :flex;
+  flex-wrap:wrap;
+  justify-content:flex-start;
+  gap:10px;
+    margin-top:30px;
+}
+.dress{
+  background-color: white;
+  width:22%;
+  border:1px solid rgb(172,171,171);
+  border-radius:6px;
+  margin-top:30px;
+  padding :20px;
+  margin:10px;
+  margin-top:30px;
+  margin-left:20px;
+  box-sizing:border-box;
+}
+.oldrs{
+  text-decoration:line-through;
+  color:rgb(135, 136, 138);
+}
+article h2{
+  color:#4b1c32;
+  margin-bottom: 5px;
+}
+.addcart{
+  border:1.5px solid #4f1b33;
+  border-radius:4px;
+  background-color: #e39f74;
+  padding :13px 6px;
+  font-size:12px;
+  font-weight:600;
+  text-transform :uppercase;
+  cursor:pointer;
+  transition :all 0.3 ease;
+}
+.addcart :hover{
+  color:#8b2435;
+}
+.dress{
+  transition:transform 0.3s ease;
+}
+.dress:hover {
+  transform:scale(1.1);
+}
+.new{
+ color:#c97843;
+  font-size:larger;
+  font-weight:700;
+}
+.foot{
+
+    background:#4b1c32;
+text-align:center;
+padding:30px ;
+
+}
+.foot p{
+    color:rgba(212, 220, 220, 0.863);
+}
+
+
+
+</style>
+
+
+
+
+<body>
+   <header>
+    <div class="logo">
+        <h1>Nishat-e-Gul</h1>
+    </div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="dress.html">Dresses</a>
+        <a href="collection.html">Collections</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+   </header> 
+    <div class="top-header">
+  <div class="small">Our Story</div>
+  <h1>About Nishat-e-Gul</h1>
+  <p>We would love to hear from you.</p>
+</div>
+<section class="dress_list">
+<article class="dress">
+  <img src="pic25.jpeg" weidth="800" height="300">
+ <br> <h3 class="text">Midnight Blue Floral</h3><br>
+  <p>Navy Blue embroidered lawn shirt with floral printed dupatta and dyed trouser</p>
+  
+  <p class="oldrs">10000Rs</p>
+  <span class="new" >Rs . 8000</span>
+  <button class="addcart">Add to Cart</button>
+</article>
+
+<article class="dress">
+    <img src="pic24.jpeg" weidth="780" height="300">
+
+  <h3>Peach Embroidered</h3><br>
+  <p>Peach pink embroidered shirt with shimmering duppatta and emblessihed trouser</p>
+  
+  <p class="oldrs">8,000Rs</p>
+  <span class="new" >Rs . 7,500</span>
+  <button class="addcart">Add to Cart</button>
+</article>
+
+<article class="dress">
+  <img src="pic19.jpeg" weidth="780" height="300">
+  <h3>Ruby Maroon Festive</h3><br>
+  <p>Maroon embroidered cambric shirt with matching dupatta and trouser </p>
+  
+  <p class="oldrs">9,000Rs</p>
+  <span class="new" >Rs . 8000</span>
+  <button class="addcart">Add to Cart</button>
+</article>
+
+<article class="dress">
+  <img src="pic22.jpeg" weidth="780" height="300">
+  <h3>Classic Brown Casual </h3><br>
+  <p>Dark Brown printed lawn 3-piece with soft dupatta</p><br>
+  <p class="oldrs">5,500Rs</p>
+  <span class="new">Rs . 4,5000</span>
+  <button class="addcart">Add to Cart</button>
+</article>
+
+<article class="dress">
+  <img src="pic21.jpeg" weidth="780" height="300">
+  <h3>Sage Mist Embriodered</h3><br>
+  <p>Light grey mint long embriodered lawn dress with dyed trouser</p>
+  
+  <p class="oldrs">7,000Rs</p>
+  <span class="new" >Rs . 6,5000</span>
+  <button class="addcart">Add to Cart</button>
+</article>
+
+<article class="dress">
+  <img src="pic20.jpeg" weidth="780" height="300">
+  <h3>Mustard Yellow Festive</h3><br>
+  <p>Mustar yellow embriodered lawn shirt with embriodered dupatta and dyed trouser</p>
+  
+  <p class="oldrs">8,500Rs</p>
+  <span class="new" >Rs . 7,300</span>
+  <button class="addcart">Add to Cart</button>
+</article>
+
+<article class="dress">
+  <img src="pic5.jpeg" weidth="780" height="300">
+  <h3>Black Gold Heritage</h3><br>
+  <p>Black embriodered lawn shirt with contrast mustard-gold dupatta and trouser</p>
+  
+  <p class="oldrs">6,500Rs</p>
+  <span class="new" >Rs . 5,500</span>
+  <button class="addcart">Add to Cart</button>
+</article>
+
+<article class="dress">
+  <img src="pic7.jpeg" weidth="780" height="300">
+  <h3>Emerald Forest Printed</h3><br>
+  <p>Dark green multi-color printed long shirt with dyed inner and trouser</p>
+  
+  <p class="oldrs">4,500</p>
+  <span class="new" >Rs . 4,000</span>
+  <button class="addcart">Add to Cart</button>
+</article>
+
+<article class="dress">
+  <img src="pic3.jpeg" weidth="780" height="300">
+  <br>
+  <h3>Forest Green Poncho</h3><br>
+  <p>Dark gren printed poncho style with tassels and dyed trouser</p><br>
+  
+  <p class="oldrs">4,000Rs</p>
+  <span class="new" >Rs . 3,500</span>
+  <button class="addcart">Add to Cart</button>
+</article>
+
+<article class="dress">
+  <img src="pic9.jpeg" weidth="780" height="300">
+  <h3>Midnight Blue</h3><br>
+  <p>Navy blue long embriodered coat with floral work,paired with blue trouser</p>
+  
+  <p class="oldrs">9,500</p>
+  <span class="new" >Rs . 9,000</span>
+  <button class="addcart">Add to Cart</button>
+</article>
+
+<article class="dress">
+  <img src="pic11.jpeg" weidth="780" height="300">
+  <h3>Rust Brown Embroidered</h3><br>
+  <p>Rust brown embriodered sharara and sheer dupatta</p>
+  
+  <p class="oldrs">8,700Rs</p>
+  <span class="new" >Rs . 8,100</span>
+  <button class="addcart">Add to Cart</button>
+</article>
+
+<article class="dress">
+  <img src="pic13.jpeg" weidth="780" height="300">
+  <h3>Pistachio Green Green</h3><br>
+  <p>Light pistachio green embroidered shirt with dyed trouser </p>
+  
+  <p class="oldrs">7,600Rs</p>
+  <span class="new" >Rs . 7,000</span>
+  <button class="addcart">Add to Cart</button>
+</article>
+
+<article class="dress">
+  <img src="pic23.jpeg" weidth="780" height="300">
+  <h3>Sage Green Chinkankari</h3><br>
+  <p>Light sage green embriodered lawn shirt with schiffli work,paired with embriodered sharara and dupatta </p>
+  
+  <p class="oldrs">10,000Rs</p>
+  <span class="new" >Rs . 9,000</span>
+  <button class="addcart">Add to Cart</button>
+</article>
+
+<article class="dress">
+  <img src="pic19.jpeg" weidth="780" height="300">
+  <h3>Magenta Pink </h3><br>
+  <p>Magenta pink embriodered cambric shirt with heavy border work,paired with dyed trouser and dupatta</p>
+  
+  <p class="oldrs">8,500Rs</p>
+  <span class="new" >Rs .8,000</span>
+  <button class="addcart">Add to Cart</button>
+</article>
+
+<article class="dress">
+  <img src="pic2.jpeg" weidth="780" height="300">
+  <h3>Emerland Floral </h3><br>
+  <p>Haris Shakeel Sky Maysori Eid Collection Replica</p><br>
+  
+  <p class="oldrs">7,500Rs</p>
+  <span class="new" >Rs . 7,000</span>
+  <button class="addcart">Add to Cart</button>
+</article>
+
+<article class="dress">
+  <img src="pic14.jpeg" weidth="780" height="300">
+  <h3>Blue White Contrast</h3>
+  <p>Black embriodered shirt with digital printed wide-leg trouser and light dupatta </p><br>
+  
+  <p class="oldrs">8,500Rs</p>
+  <span class="new" >Rs . 8,000</span>
+  <button class="addcart">Add to Cart</button>
+</article>
+
+<article class="dress">
+  <img src="pic15.jpeg" weidth="780" height="300">
+  <h2>Lovry White Contrast</h2><br>
+  <p>Lovry white pleated lawn shirt with wide trouser and contrast black embriodered dupatta</p>
+  
+  <p class="oldrs">8,000Rs</p>
+  <span class="new" >Rs . 7,500</span>
+  <button class="addcart">Add to Cart</button>
+</article>
+
+<article class="dress">
+  <img src="pic16.jpeg" weidth="780" height="300">
+  <h2>Emerland Velvet Luxury</h2>
+  <p>Dark emerald green velvet long shirt with stone and sitara work,paired with dupatta</p>
+  
+  <p class="oldrs">9,000Rs</p>
+  <span class="new">Rs . 8,500</span>
+  <button class="addcart">Add to Cart</button>
+</article>
+
+</section>
+<footer class ="foot">
+<center><p>©     2026   || Nishat-e-Gul</p></center>  
+</footer>
+</body>
+</html>
